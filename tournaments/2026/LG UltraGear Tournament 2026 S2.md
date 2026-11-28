@@ -67,7 +67,7 @@
 #### Ключевые даты
 
 - **Дата анонса:** 28 ноября 2026 года
-- **Открытие регистрации:** 5 декабря 2026 года в 17:00 CET (21:00 GMT+5)
+- **Открытие регистрации:** 5 декабря 2026 года в 15:00 CET (19:00 GMT+5)
 - **Закрытие регистрации:** 10 декабря 2026 года в 15:00 CET (19:00 GMT+5)
 
 - MySkill оставляет за собой право повторно открыть регистрацию в случае отказа одной или нескольких команд от участия.
@@ -150,7 +150,7 @@ To determine the eight (8) teams that will secure slots in the **LG UltraGear™
 #### Key Dates
 
 - **Announcement date:** 28 November 2026
-- **Registration opens:** 5 December 2026 at 17:00 CET (21:00 GMT+5)
+- **Registration opens:** 5 December 2026 at 15:00 CET (19:00 GMT+5)
 - **Registration closes:** 10 December 2026 at 15:00 CET (19:00 GMT+5)
 
 - MySkill reserves the right to reopen registration if one or more teams withdraw from the tournament.
