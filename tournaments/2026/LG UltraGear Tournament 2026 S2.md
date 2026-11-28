@@ -1,7 +1,5 @@
 # LG UltraGear™ Tournament 2026 S2
 
-![LG UltraGear™ Tournament 2026 S2](images/lg_ultragear_tournament_2026_s2.webp)
-
 ## [RU]
 
 ❗️ Уважаемые представители киберспортивного сообщества!
