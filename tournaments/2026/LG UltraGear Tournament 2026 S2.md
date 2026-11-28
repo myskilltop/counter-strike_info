@@ -49,18 +49,18 @@
 1. **Основной критерий — Valve Regional Standings (VRS):**
    Приоритет получают команды в соответствии с их позицией в глобальном рейтинге VRS, опубликованном **7 декабря 2026 года**.
 2. **Вторичный критерий — предполагаемый рейтинг VRS от HLTV (Estimated VRS):**
-   Для команд, отсутствующих в официальном рейтинге VRS на момент его фиксации, вторичным критерием отбора является их позиция в предполагаемом глобальном рейтинге VRS (Estimated VRS), рассчитываемом [HLTV.org](https://www.hltv.org), актуальном на **8 декабря 2026 года**.
+   Для команд, отсутствующих в официальном рейтинге VRS на момент его фиксации, вторичным критерием отбора является их позиция в предполагаемом глобальном рейтинге VRS (Estimated VRS), рассчитываемом [HLTV.org](https://www.hltv.org), актуальном на **9 декабря 2026 года**.
 3. **Третичный критерий — рейтинг HLTV:**
    Для команд, отсутствующих как в официальном рейтинге VRS, так и в Estimated VRS, следующим критерием отбора является их актуальная позиция в мировом командном рейтинге [HLTV.org](https://www.hltv.org).
    Финальный снимок рейтинга HLTV фиксируется **7 декабря 2026 года**.
 4. **Четвертичный критерий — личные профили игроков HLTV:**
    Для команд, которые не могут быть ранжированы по вышеуказанным критериям, отбор осуществляется на основании индивидуальных профилей игроков состава на [HLTV.org](https://www.hltv.org).
-   Финальный снимок состава и профилей игроков фиксируется **9 декабря 2026 года**.
+   Финальный снимок состава и профилей игроков фиксируется **10 декабря 2026 года**.
 5. **Пятый критерий — дата и время регистрации:**
    Если после применения всех вышеуказанных критериев команды по-прежнему не могут быть ранжированы, приоритет определяется по дате и времени завершения регистрации.
-   Финальный порядок фиксируется на момент закрытия регистрации — **9 декабря 2026 года**.
+   Финальный порядок фиксируется на момент закрытия регистрации — **10 декабря 2026 года**.
 
-**Финализация списка участников:** окончательный список восьми (8) команд, получивших слоты на **LG UltraGear™ Tournament 2026 S2**, формируется после закрытия регистрации **9 декабря 2026 года** с учётом всех заявок и в соответствии с указанной иерархией отбора.
+**Финализация списка участников:** окончательный список восьми (8) команд, получивших слоты на **LG UltraGear™ Tournament 2026 S2**, формируется после закрытия регистрации **10 декабря 2026 года** с учётом всех заявок и в соответствии с указанной иерархией отбора.
 
 - После подачи нашей заявки HLTV.org определит, какие стадии и матчи будут учитываться в рамках VRS. До официального подтверждения данный статус не гарантируется.
 
@@ -68,7 +68,7 @@
 
 - **Дата анонса:** 28 ноября 2026 года
 - **Открытие регистрации:** 5 декабря 2026 года в 17:00 CET (21:00 GMT+5)
-- **Закрытие регистрации:** 9 декабря 2026 года в 17:00 CET (21:00 GMT+5)
+- **Закрытие регистрации:** 10 декабря 2026 года в 15:00 CET (19:00 GMT+5)
 
 - MySkill оставляет за собой право повторно открыть регистрацию в случае отказа одной или нескольких команд от участия.
 - MySkill также оставляет за собой право отказать в участии любой команде или игроку при наличии активного VAC-бана, а также в случае нарушений принципов спортивной честности, включая мошенничество, матчфиксинг и иные формы недобросовестной игры.
@@ -132,18 +132,18 @@ To determine the eight (8) teams that will secure slots in the **LG UltraGear™
 1. **Primary criterion — Valve Regional Standings (VRS):**
    Teams will be given priority according to their positions in the official global VRS published on **7 December 2026**.
 2. **Secondary criterion — HLTV Estimated VRS:**
-   For teams not included in the official VRS ranking at the time of its snapshot, the secondary criterion will be their position in the global Estimated VRS ranking calculated by [HLTV.org](https://www.hltv.org) as of **8 December 2026**.
+   For teams not included in the official VRS ranking at the time of its snapshot, the secondary criterion will be their position in the global Estimated VRS ranking calculated by [HLTV.org](https://www.hltv.org) as of **9 December 2026**.
 3. **Tertiary criterion — HLTV team ranking:**
    For teams not included in either the official VRS ranking or the HLTV Estimated VRS ranking, the next criterion will be their position in the global [HLTV.org](https://www.hltv.org) team ranking.
    The final HLTV ranking snapshot will be taken on **7 December 2026**.
 4. **Fourth criterion — HLTV player profiles:**
    For teams that cannot be ranked using the aforementioned criteria, selection will be based on the individual [HLTV.org](https://www.hltv.org) profiles of their roster members.
-   The final snapshot of the roster and player profiles will be taken on **9 December 2026**.
+   The final snapshot of the roster and player profiles will be taken on **10 December 2026**.
 5. **Fifth criterion — Registration date and time:**
    If, after applying all of the above criteria, teams still cannot be ranked, priority will be determined by the date and time of registration completion.
-   The final order will be established at the time of registration closure — **9 December 2026**.
+   The final order will be established at the time of registration closure — **10 December 2026**.
 
-**Finalisation of the participant list:** the final list of eight (8) teams that have secured slots in the LG UltraGear™ Tournament 2026 S2 will be determined after the registration period closes on **9 December 2026**, taking into account all applications and in accordance with the specified selection criteria.
+**Finalisation of the participant list:** the final list of eight (8) teams that have secured slots in the LG UltraGear™ Tournament 2026 S2 will be determined after the registration period closes on **10 December 2026**, taking into account all applications and in accordance with the specified selection criteria.
 
 - Following the submission of our formal application, HLTV.org will determine which stages and matches will count towards VRS. Ranking status is not guaranteed until officially confirmed.
 
@@ -151,7 +151,7 @@ To determine the eight (8) teams that will secure slots in the **LG UltraGear™
 
 - **Announcement date:** 28 November 2026
 - **Registration opens:** 5 December 2026 at 17:00 CET (21:00 GMT+5)
-- **Registration closes:** 9 December 2026 at 17:00 CET (21:00 GMT+5)
+- **Registration closes:** 10 December 2026 at 15:00 CET (19:00 GMT+5)
 
 - MySkill reserves the right to reopen registration if one or more teams withdraw from the tournament.
 - MySkill also reserves the right to refuse participation to any team or player with an active VAC ban, as well as in cases of violations of the principles of fair play, including cheating, match-fixing, and other forms of unsportsmanlike conduct.
