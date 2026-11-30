@@ -7,7 +7,7 @@
   - [Внутриигровые правила](rules/general/in_game_rules_rus.md)
   - [Регламент составов](rules/general/roster_rules_rus.md)
 - Турниры
-  - [LG UltraGear™ Tournament 2026 S2](tournaments/2026/LG%20UltraGear%20Tournament%202026%20S2.md)
+  - [LG UltraGear™ 1000Hz Cup](tournaments/2026/LG%20UltraGear%20Tournament%202026%20S2.md)
   - [MySkill Pro League Series 1 (2026)](tournaments/2026/MySkill%20Pro%20League%20Series%201.md)
   - [Архив 2025](tournaments/2025)
 
@@ -18,7 +18,7 @@
   - [In-Game Rules](rules/general/in_game_rules_eng.md)
   - [Roster Rules](rules/general/roster_rules_eng.md)
 - Tournaments
-  - [LG UltraGear™ Tournament 2026 S2](tournaments/2026/LG%20UltraGear%20Tournament%202026%20S2.md)
+  - [LG UltraGear™ 1000Hz Cup](tournaments/2026/LG%20UltraGear%20Tournament%202026%20S2.md)
   - [MySkill Pro League Series 1 (2026)](tournaments/2026/MySkill%20Pro%20League%20Series%201.md)
   - [2025 Archive](tournaments/2025)
 

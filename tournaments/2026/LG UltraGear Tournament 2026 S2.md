@@ -1,10 +1,14 @@
-# LG UltraGear™ Tournament 2026 S2
+# LG UltraGear™ 1000Hz Cup
+
+![LG UltraGear™ 1000Hz Cup](images/lg_ultragear_1000hz_cup.jpg)
+
+> Ранее — LG UltraGear™ Tournament 2026 S2 · Formerly LG UltraGear™ Tournament 2026 S2 ([уведомление · notice](../../announcements/2026/lg_ultragear_tournament_2026_s2_renamed_to_1000hz_cup.md))
 
 ## [RU]
 
 ❗️ Уважаемые представители киберспортивного сообщества!
 
-🔥 Добро пожаловать на **LG UltraGear™ Tournament 2026 S2** — VRS LAN-турнир в Алматы от LG UltraGear™!
+🔥 Добро пожаловать на **LG UltraGear™ 1000Hz Cup** — VRS LAN-турнир в Алматы от LG UltraGear™!
 
 - **Тип турнира:** Tier 2, Ranked Tournament (результаты учитываются в Valve Regional Standings) — без прямых VRS-инвайтов (Direct VRS Invites) и вайлдкардов.
 - Зарегистрироваться может любая команда из Global Region согласно официальному регламенту Valve.
@@ -44,7 +48,7 @@
 
 ### ℹ️ Дополнительная информация
 
-Для определения восьми (8) команд, которые получат слоты на **LG UltraGear™ Tournament 2026 S2**, будет использоваться иерархическая система рейтингов, направленная на обеспечение объективного, конкурентного и справедливого отбора участников:
+Для определения восьми (8) команд, которые получат слоты на **LG UltraGear™ 1000Hz Cup**, будет использоваться иерархическая система рейтингов, направленная на обеспечение объективного, конкурентного и справедливого отбора участников:
 
 1. **Основной критерий — Valve Regional Standings (VRS):**
    Приоритет получают команды в соответствии с их позицией в глобальном рейтинге VRS, опубликованном **7 декабря 2026 года**.
@@ -60,7 +64,7 @@
    Если после применения всех вышеуказанных критериев команды по-прежнему не могут быть ранжированы, приоритет определяется по дате и времени завершения регистрации.
    Финальный порядок фиксируется на момент закрытия регистрации — **10 декабря 2026 года**.
 
-**Финализация списка участников:** окончательный список восьми (8) команд, получивших слоты на **LG UltraGear™ Tournament 2026 S2**, формируется после закрытия регистрации **10 декабря 2026 года** с учётом всех заявок и в соответствии с указанной иерархией отбора.
+**Финализация списка участников:** окончательный список восьми (8) команд, получивших слоты на **LG UltraGear™ 1000Hz Cup**, формируется после закрытия регистрации **10 декабря 2026 года** с учётом всех заявок и в соответствии с указанной иерархией отбора.
 
 - После подачи нашей заявки HLTV.org определит, какие стадии и матчи будут учитываться в рамках VRS. До официального подтверждения данный статус не гарантируется.
 
@@ -87,7 +91,7 @@
 
 ❗️ Dear members of the esports community!
 
-🔥 Welcome to the **LG UltraGear™ Tournament 2026 S2** — a VRS LAN tournament in Almaty by LG UltraGear™!
+🔥 Welcome to the **LG UltraGear™ 1000Hz Cup** — a VRS LAN tournament in Almaty by LG UltraGear™!
 
 - **Tournament type:** Tier 2, Ranked Tournament (results count towards the Valve Regional Standings) — no Direct VRS Invites and no Wildcards.
 - Any team from the Global Region, as defined in Valve's official regulations, is eligible to sign up.
@@ -127,7 +131,7 @@ The prize pool is fixed in Kazakhstani tenge (KZT). All amounts in US dollars (U
 
 ### ℹ️ Additional Information
 
-To determine the eight (8) teams that will secure slots in the **LG UltraGear™ Tournament 2026 S2**, a hierarchical ranking system will be used to ensure an objective, competitive, and fair selection process:
+To determine the eight (8) teams that will secure slots in the **LG UltraGear™ 1000Hz Cup**, a hierarchical ranking system will be used to ensure an objective, competitive, and fair selection process:
 
 1. **Primary criterion — Valve Regional Standings (VRS):**
    Teams will be given priority according to their positions in the official global VRS published on **7 December 2026**.
@@ -143,7 +147,7 @@ To determine the eight (8) teams that will secure slots in the **LG UltraGear™
    If, after applying all of the above criteria, teams still cannot be ranked, priority will be determined by the date and time of registration completion.
    The final order will be established at the time of registration closure — **10 December 2026**.
 
-**Finalisation of the participant list:** the final list of eight (8) teams that have secured slots in the LG UltraGear™ Tournament 2026 S2 will be determined after the registration period closes on **10 December 2026**, taking into account all applications and in accordance with the specified selection criteria.
+**Finalisation of the participant list:** the final list of eight (8) teams that have secured slots in the LG UltraGear™ 1000Hz Cup will be determined after the registration period closes on **10 December 2026**, taking into account all applications and in accordance with the specified selection criteria.
 
 - Following the submission of our formal application, HLTV.org will determine which stages and matches will count towards VRS. Ranking status is not guaranteed until officially confirmed.
 
