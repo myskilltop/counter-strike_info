@@ -19,7 +19,10 @@
 - **Даты:** 23–24 декабря 2026 года
 - **Команды:** 8
 - **Регистрация:** команды с наивысшим рейтингом будут отобраны из числа участников, прошедших открытую регистрацию (первичный отбор — по VRS, вторичный — по предполагаемому рейтингу VRS от HLTV (Estimated VRS), третичный — по командному рейтингу HLTV, четвёртый — по HLTV-профилям игроков, пятый — по дате и времени завершения регистрации).
-- **Публичный список регистраций** (время и порядок регистрации команд): `<ССЫЛКА>`
+- 📝 **Ссылка на регистрацию:** https://forms.gle/7ukkGcsVR6jATmiYA
+- 📋 **Публичный список регистраций** (время и порядок регистрации команд): [Google Sheets](https://docs.google.com/spreadsheets/d/e/2PACX-1vR81lU4wum-_1DmytQzNV4M_8mW7OOWgMWvKXGFGffrISree0Zlc8IRbG0CgSP1CRMJXUqz2ybooBua/pubhtml?gid=929670268&single=true)
+- 📅 **Расписание турнира:** [Google Sheets](https://docs.google.com/spreadsheets/d/e/2PACX-1vTzync4KewWc_EdF4fja7cdsy9eIM0eJJMn2nqyIXmyLL6Mo-ConAco15VJ1T-UHYebMZlcwwzuw3NN/pubhtml)
+- 📖 **Официальный регламент:** [Общий регламент MySkill](https://github.com/myskilltop/counter-strike_info/blob/main/rules/general/general_rulebook_rus.md)
 - **Вступительный взнос:** 1 000 USD (~ 460 000 KZT) с команды.
   Сумма вступительного взноса в тенге (KZT) указана ориентировочно и рассчитывается по официальному курсу Национального Банка Республики Казахстан, действующему на дату оплаты взноса.
 - **Виза:** Республика Казахстан
@@ -102,7 +105,10 @@
 - **Dates:** December 23–24, 2026
 - **Teams:** 8
 - **Registration:** the highest-ranked teams will be selected from open registration (primary seeding by VRS, secondary seeding by HLTV Estimated VRS, tertiary seeding by HLTV team ranking, fourth criterion by HLTV player profiles, and fifth criterion by the date and time of registration completion).
-- **Public registration list** (registration time and order of teams): `<LINK>`
+- 📝 **Registration link:** https://forms.gle/7ukkGcsVR6jATmiYA
+- 📋 **Public registration list** (registration time and order of teams): [Google Sheets](https://docs.google.com/spreadsheets/d/e/2PACX-1vR81lU4wum-_1DmytQzNV4M_8mW7OOWgMWvKXGFGffrISree0Zlc8IRbG0CgSP1CRMJXUqz2ybooBua/pubhtml?gid=929670268&single=true)
+- 📅 **Schedule:** [Google Sheets](https://docs.google.com/spreadsheets/d/e/2PACX-1vTzync4KewWc_EdF4fja7cdsy9eIM0eJJMn2nqyIXmyLL6Mo-ConAco15VJ1T-UHYebMZlcwwzuw3NN/pubhtml)
+- 📖 **Regulations:** [MySkill General Rulebook](https://github.com/myskilltop/counter-strike_info/blob/main/rules/general/general_rulebook_eng.md)
 - **Entry Fee:** 1,000 USD (~ 460,000 KZT) per team.
   The entry fee amount in Kazakhstani tenge (KZT) is approximate and will be calculated using the official exchange rate of the National Bank of the Republic of Kazakhstan applicable on the date of payment.
 - **Visa:** Republic of Kazakhstan
