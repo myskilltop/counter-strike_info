@@ -4,6 +4,8 @@
 
 > Ранее — LG UltraGear™ Tournament 2026 S2 · Formerly LG UltraGear™ Tournament 2026 S2 ([уведомление · notice](../../announcements/2026/lg_ultragear_tournament_2026_s2_renamed_to_1000hz_cup.md))
 >
+> 🏆 [Окончательный сидинг · Final seeding](../../announcements/2026/lg_ultragear_1000hz_cup_final_seeding.md)
+>
 > 📋 [Предварительный сидинг · Preliminary seeding](../../announcements/2026/lg_ultragear_1000hz_cup_preliminary_seeding.md)
 
 ## [RU]
