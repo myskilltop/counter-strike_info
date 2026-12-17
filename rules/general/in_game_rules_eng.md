@@ -79,8 +79,8 @@ Standard match settings:
 - Overtime rounds: Best of 6 (mp_overtime_maxrounds 6)
 - Overtime start money: $12,500 (mp_overtime_startmoney 12500)
 - Round restart delay: 5 seconds (mp_round_restart_delay 5)
-- Halftime break: 3–4 minutes
-- Overtime break: disabled
+- Halftime break: 60 seconds
+- Overtime break: 15 seconds
 - Prohibited items: none (mp_items_prohibited "")
 
 ### 5. Overtimes
