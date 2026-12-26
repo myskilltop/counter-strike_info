@@ -181,6 +181,11 @@ MySkill reserves the right to refuse participation to players who hold active ba
 https://www.faceit.com/ru/players/Blessedez | Ban Evasion (aS1cKx666) | 2025-05-05 | 2027-05-05 | [Source](https://www.hltv.org/matches/2383539/modeame-vs-iberian-soul-exort-the-proving-grounds-season-2)
 **https://www.faceit.com/ru/players/123s3x** | Ban Evasion (dan1q) | 2025-05-27 | **Permanent**
 76561199824074233 | https://www.faceit.com/en/players/albanno2711 | Repeated deception of the administration | 2025-10-21 | 2026-10-21
+**76561199654650429** | mostly | https://cs.myskilltop.kz/players/76561199654650429 | Cheating | 2026-12-26 | **Permanent**
+**76561198884307946** | input lag l ЖU3HU 6OЛbWE HE CYЩE | https://cs.myskilltop.kz/players/76561198884307946 | Playing with a cheater (mostly) | 2026-12-26 | **Permanent**
+**76561199113942969** | gign | https://cs.myskilltop.kz/players/76561199113942969 | Playing with a cheater (mostly) | 2026-12-26 | **Permanent**
+**76561199015223335** | k1p0o | https://cs.myskilltop.kz/players/76561199015223335 | Playing with a cheater (mostly) | 2026-12-26 | **Permanent**
+**76561198800563165** | fentao | https://cs.myskilltop.kz/players/76561198800563165 | Playing with a cheater (mostly) | 2026-12-26 | **Permanent**
 
 ---
 
@@ -374,6 +379,11 @@ Myskill оставляет за собой право отказать в уча
 https://www.faceit.com/ru/players/Blessedez | Ban Evasion (aS1cKx666) | 2025-05-05 | 2027-05-05 | [Source](https://www.hltv.org/matches/2383539/modeame-vs-iberian-soul-exort-the-proving-grounds-season-2)
 **https://www.faceit.com/ru/players/123s3x** | Ban Evasion (dan1q) | 2025-05-27 | **Permanent**
 76561199824074233 | https://www.faceit.com/en/players/albanno2711 | Неоднократный обман администрации | 2025-10-21 | 2026-10-21
+**76561199654650429** | mostly | https://cs.myskilltop.kz/players/76561199654650429 | Читы | 2026-12-26 | **Permanent**
+**76561198884307946** | input lag l ЖU3HU 6OЛbWE HE CYЩE | https://cs.myskilltop.kz/players/76561198884307946 | Игра с читером (mostly) | 2026-12-26 | **Permanent**
+**76561199113942969** | gign | https://cs.myskilltop.kz/players/76561199113942969 | Игра с читером (mostly) | 2026-12-26 | **Permanent**
+**76561199015223335** | k1p0o | https://cs.myskilltop.kz/players/76561199015223335 | Игра с читером (mostly) | 2026-12-26 | **Permanent**
+**76561198800563165** | fentao | https://cs.myskilltop.kz/players/76561198800563165 | Игра с читером (mostly) | 2026-12-26 | **Permanent**
 
 ---
 
